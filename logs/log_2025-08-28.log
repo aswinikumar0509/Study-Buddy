@@ -1,0 +1,23 @@
+2025-08-28 22:20:20,032 - INFO - \U0001f680 Starting the LLMOps data pipeline...
+2025-08-28 22:20:20,032 - ERROR - Error loading documents from C:/Users/aswin/OneDrive/Documents/Data Science/Gen AI/GOV_Study_Buddy/txt_output: 'str' object has no attribute 'exists'
+2025-08-28 22:20:20,033 - ERROR - Traceback:Traceback (most recent call last):
+  File "C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\src\components\data_ingestion.py", line 17, in load_documents_from_text_file
+    if not file_path.exists() or not file_path.is_file():
+AttributeError: 'str' object has no attribute 'exists'
+
+2025-08-28 22:20:20,033 - ERROR - \u274c Pipeline failed with error: No documents loaded. Please check your input file. | Error: None | File: Unknown File | Line: Unknown Line
+2025-08-28 22:23:12,929 - INFO - \U0001f680 Starting the LLMOps data pipeline...
+2025-08-28 22:23:12,929 - ERROR - Error loading documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output: File does not exist: C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output
+2025-08-28 22:23:12,930 - ERROR - Traceback:
+Traceback (most recent call last):
+  File "C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\src\components\data_ingestion.py", line 26, in load_documents_from_text_file
+    raise FileNotFoundError(f"File does not exist: {file_path}")
+FileNotFoundError: File does not exist: C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output
+
+2025-08-28 22:23:12,930 - ERROR - \u274c Pipeline failed with error: No documents loaded. Please check your input file. | Error: None | File: Unknown File | Line: Unknown Line
+2025-08-28 22:25:15,414 - INFO - \U0001f680 Starting the LLMOps data pipeline...
+2025-08-28 22:25:15,414 - ERROR - Error loading documents from C:/Users/aswin/OneDrive/Documents/Data Science/Gen AI/GOV_Study_Buddy/txt_output: Error loading C:/Users/aswin/OneDrive/Documents/Data Science/Gen AI/GOV_Study_Buddy/txt_output
+2025-08-28 22:25:15,414 - ERROR - \u274c Pipeline failed with error: No documents loaded. Please check your input file. | Error: None | File: Unknown File | Line: Unknown Line
+2025-08-28 22:29:50,868 - INFO - \U0001f680 Starting the LLMOps data pipeline...
+2025-08-28 22:29:50,868 - ERROR - Error loading documents from C:/Users/aswin/OneDrive/Documents/Data Science/Gen AI/GOV_Study_Buddy/txt_output: Got a directory, expected a file: C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output. Use load_documents_from_directory() for folders.
+2025-08-28 22:29:50,869 - ERROR - \u274c Pipeline failed with error: No documents loaded. Please check your input file. | Error: None | File: Unknown File | Line: Unknown Line

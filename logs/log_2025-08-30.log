@@ -1,0 +1,879 @@
+2025-08-30 00:55:38,747 - INFO - \U0001f680 Starting the LLMOps data pipeline...
+2025-08-30 00:55:38,747 - ERROR - Error loading documents from C:/Users/aswin/OneDrive/Documents/Data Science/Gen AI/GOV_Study_Buddy/txt_output: Got a directory, expected a file: C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output. Use load_documents_from_directory() for folders.
+2025-08-30 00:55:38,747 - ERROR - \u274c Pipeline failed with error: No documents loaded. Please check your input file. | Error: None | File: Unknown File | Line: Unknown Line
+2025-08-30 00:56:22,186 - INFO - \U0001f680 Starting the LLMOps data pipeline...
+2025-08-30 00:56:22,199 - ERROR - Error loading documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output: Got a directory, expected a file: C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output. Use load_documents_from_directory() for folders.
+2025-08-30 00:56:22,199 - ERROR - \u274c Pipeline failed with error: No documents loaded. Please check your input file. | Error: None | File: Unknown File | Line: Unknown Line
+2025-08-30 01:01:27,818 - INFO - \U0001f680 Starting the LLMOps data pipeline...
+2025-08-30 01:01:27,834 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1755852413_upsc-mains-2025-Essay-%20paper.txt
+2025-08-30 01:01:27,835 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1755852413_upsc-mains-2025-Essay-%20paper_1.txt
+2025-08-30 01:01:27,835 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1755852413_upsc-mains-2025-Essay-%20paper_2.txt
+2025-08-30 01:01:27,835 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1755852413_upsc-mains-2025-Essay-%20paper_3.txt
+2025-08-30 01:01:27,835 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1755852413_upsc-mains-2025-Essay-%20paper_4.txt
+2025-08-30 01:01:27,835 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1755852413_upsc-mains-2025-Essay-%20paper_5.txt
+2025-08-30 01:01:27,835 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1755852413_upsc-mains-2025-Essay-%20paper_6.txt
+2025-08-30 01:01:27,835 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1755852413_upsc-mains-2025-Essay-%20paper_7.txt
+2025-08-30 01:01:27,843 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1755852413_upsc-mains-2025-Essay-%20paper_8.txt
+2025-08-30 01:01:27,844 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1755852413_upsc-mains-2025-Essay-%20paper_9.txt
+2025-08-30 01:01:27,856 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20MAins%202025%20GS%20Paper%203.txt
+2025-08-30 01:01:27,856 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20MAins%202025%20GS%20Paper%203_1.txt
+2025-08-30 01:01:27,856 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20MAins%202025%20GS%20Paper%203_2.txt
+2025-08-30 01:01:27,856 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20MAins%202025%20GS%20Paper%203_3.txt
+2025-08-30 01:01:27,856 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20MAins%202025%20GS%20Paper%203_4.txt
+2025-08-30 01:01:27,856 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20MAins%202025%20GS%20Paper%203_5.txt
+2025-08-30 01:01:27,864 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20MAins%202025%20GS%20Paper%203_6.txt
+2025-08-30 01:01:27,865 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20MAins%202025%20GS%20Paper%203_7.txt
+2025-08-30 01:01:27,866 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20MAins%202025%20GS%20Paper%203_8.txt
+2025-08-30 01:01:27,867 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20MAins%202025%20GS%20Paper%203_9.txt
+2025-08-30 01:01:27,874 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20Mains%202025%20GS%20Paper%204.txt
+2025-08-30 01:01:27,875 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20Mains%202025%20GS%20Paper%204_1.txt
+2025-08-30 01:01:27,876 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20Mains%202025%20GS%20Paper%204_2.txt
+2025-08-30 01:01:27,878 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20Mains%202025%20GS%20Paper%204_3.txt
+2025-08-30 01:01:27,879 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20Mains%202025%20GS%20Paper%204_4.txt
+2025-08-30 01:01:27,880 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20Mains%202025%20GS%20Paper%204_5.txt
+2025-08-30 01:01:27,881 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20Mains%202025%20GS%20Paper%204_6.txt
+2025-08-30 01:01:27,883 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20Mains%202025%20GS%20Paper%204_7.txt
+2025-08-30 01:01:27,883 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20Mains%202025%20GS%20Paper%204_8.txt
+2025-08-30 01:01:27,884 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097145_UPSC%20Mains%202025%20GS%20Paper%204_9.txt
+2025-08-30 01:01:27,893 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%201.txt
+2025-08-30 01:01:27,894 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%201_1.txt
+2025-08-30 01:01:27,896 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%201_2.txt
+2025-08-30 01:01:27,897 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%201_3.txt
+2025-08-30 01:01:27,899 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%201_4.txt
+2025-08-30 01:01:27,899 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%201_5.txt
+2025-08-30 01:01:27,902 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%201_6.txt
+2025-08-30 01:01:27,903 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%201_7.txt
+2025-08-30 01:01:27,905 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%201_8.txt
+2025-08-30 01:01:27,906 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%201_9.txt
+2025-08-30 01:01:27,920 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%202.txt
+2025-08-30 01:01:27,922 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%202_1.txt
+2025-08-30 01:01:27,923 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%202_2.txt
+2025-08-30 01:01:27,925 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%202_3.txt
+2025-08-30 01:01:27,926 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%202_4.txt
+2025-08-30 01:01:27,928 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%202_5.txt
+2025-08-30 01:01:27,929 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%202_6.txt
+2025-08-30 01:01:27,930 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%202_7.txt
+2025-08-30 01:01:27,932 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%202_8.txt
+2025-08-30 01:01:27,934 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\1756097146_UPSC%20Mains%202025%20GS%20Paper%202_9.txt
+2025-08-30 01:01:27,947 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\class 9 abc.txt
+2025-08-30 01:01:27,960 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\class 9 science.txt
+2025-08-30 01:01:27,973 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\Class_XII_Heritage_Craft_-_Craft_Traditions_of_India.txt
+2025-08-30 01:01:27,985 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\Copy of our environmemnt class 7 - Copy.txt
+2025-08-30 01:01:27,994 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\Copy of our past class 7 social science.txt
+2025-08-30 01:01:28,005 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\Copy of science class 7.txt
+2025-08-30 01:01:28,016 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\economics class 9.txt
+2025-08-30 01:01:28,028 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\Geography.txt
+2025-08-30 01:01:28,039 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\History6.txt
+2025-08-30 01:01:28,051 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\Introduction to Indian Art  _.txt
+2025-08-30 01:01:28,061 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-10-Economics.txt
+2025-08-30 01:01:28,075 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-10-Geography.txt
+2025-08-30 01:01:28,088 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-10-History.txt
+2025-08-30 01:01:28,103 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-10-Political-Science.txt
+2025-08-30 01:01:28,116 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-10-Science-Exemplar-Problems-1.txt
+2025-08-30 01:01:28,130 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-10-Science.txt
+2025-08-30 01:01:28,144 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-11-Economics.txt
+2025-08-30 01:01:28,159 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-11-Geography-Part-1.txt
+2025-08-30 01:01:28,170 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-11-Geography-Part-2 (1).txt
+2025-08-30 01:01:28,183 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-11-Geography-Practical.txt
+2025-08-30 01:01:28,193 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-11-Heritage-Crafts.txt
+2025-08-30 01:01:28,206 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-11-Political-Science-Part-1.txt
+2025-08-30 01:01:28,218 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-11-Political-Science-Part-2-1.txt
+2025-08-30 01:01:28,229 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-11-Sociology-Part-1 (1).txt
+2025-08-30 01:01:28,238 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-11-Sociology-Part-2.txt
+2025-08-30 01:01:28,253 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-Biology.txt
+2025-08-30 01:01:28,267 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-Chemistry-Part-1.txt
+2025-08-30 01:01:28,281 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-Chemistry-Part-2.txt
+2025-08-30 01:01:28,293 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-Economics-Part-1.txt
+2025-08-30 01:01:28,305 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-Economics-Part-2.txt
+2025-08-30 01:01:28,317 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-Geography-Part-1.txt
+2025-08-30 01:01:28,325 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-Geography-Part-2.txt
+2025-08-30 01:01:28,335 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-History-Part-1 (1).txt
+2025-08-30 01:01:28,353 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-History-Part-2.txt
+2025-08-30 01:01:28,365 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-History-Part-3.txt
+2025-08-30 01:01:28,379 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-Physics-Part-1.txt
+2025-08-30 01:01:28,392 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-Physics-Part-2.txt
+2025-08-30 01:01:28,404 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-Political-Science-Part-1.txt
+2025-08-30 01:01:28,417 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-Political-Science-Part-2.txt
+2025-08-30 01:01:28,432 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-Sociology-Part-1.txt
+2025-08-30 01:01:28,444 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-12-Sociology-Part-2.txt
+2025-08-30 01:01:28,455 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-9-Geography-1.txt
+2025-08-30 01:01:28,465 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\NCERT-Class-9-Science-Exemplar-Problems.txt
+2025-08-30 01:01:28,475 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\OUR PAST PART 2 CLASS 8 SOCIAL SCIENCE.txt
+2025-08-30 01:01:28,486 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\Polity6.txt
+2025-08-30 01:01:28,500 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\science class 6.txt
+2025-08-30 01:01:28,510 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\science class 8.txt
+2025-08-30 01:01:28,524 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\social science 7.txt
+2025-08-30 01:01:28,535 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\SOCIAL SCIENCE AND POLITICAL LIFE PART 3.txt
+2025-08-30 01:01:28,544 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\social science class 8.txt
+2025-08-30 01:01:28,556 - INFO - Loaded 1 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output\social science demo part 1.txt
+2025-08-30 01:01:28,559 - INFO - Filtered to 101 minimal documents.
+2025-08-30 01:01:39,659 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:01:39,659 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:01:44,424 - INFO - Successfully prepared 24416 text chunks with embeddings.
+2025-08-30 01:01:56,131 - INFO - \u2705 Created Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:02:01,280 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 50).
+2025-08-30 01:02:06,086 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 100).
+2025-08-30 01:02:10,873 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 150).
+2025-08-30 01:02:15,654 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 200).
+2025-08-30 01:02:20,748 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 250).
+2025-08-30 01:02:25,898 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 300).
+2025-08-30 01:02:31,483 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 350).
+2025-08-30 01:02:36,963 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 400).
+2025-08-30 01:02:41,861 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 450).
+2025-08-30 01:02:47,645 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 500).
+2025-08-30 01:02:53,902 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 550).
+2025-08-30 01:02:59,163 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 600).
+2025-08-30 01:03:04,463 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 650).
+2025-08-30 01:03:10,417 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 700).
+2025-08-30 01:03:16,224 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 750).
+2025-08-30 01:03:21,797 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 800).
+2025-08-30 01:03:27,410 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 850).
+2025-08-30 01:03:32,939 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 900).
+2025-08-30 01:03:38,359 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 950).
+2025-08-30 01:03:44,164 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1000).
+2025-08-30 01:03:49,636 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1050).
+2025-08-30 01:03:55,311 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1100).
+2025-08-30 01:04:00,885 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1150).
+2025-08-30 01:04:06,807 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1200).
+2025-08-30 01:04:12,276 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1250).
+2025-08-30 01:04:18,027 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1300).
+2025-08-30 01:04:23,402 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1350).
+2025-08-30 01:04:30,313 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1400).
+2025-08-30 01:04:35,944 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1450).
+2025-08-30 01:04:41,285 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1500).
+2025-08-30 01:04:46,280 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1550).
+2025-08-30 01:04:51,874 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1600).
+2025-08-30 01:04:57,449 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1650).
+2025-08-30 01:05:02,533 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1700).
+2025-08-30 01:05:07,666 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1750).
+2025-08-30 01:05:13,434 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1800).
+2025-08-30 01:05:18,906 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1850).
+2025-08-30 01:05:23,890 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1900).
+2025-08-30 01:05:29,314 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 1950).
+2025-08-30 01:05:35,974 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2000).
+2025-08-30 01:05:41,864 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2050).
+2025-08-30 01:05:47,300 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2100).
+2025-08-30 01:05:52,683 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2150).
+2025-08-30 01:05:58,041 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2200).
+2025-08-30 01:06:03,699 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2250).
+2025-08-30 01:06:09,308 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2300).
+2025-08-30 01:06:14,358 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2350).
+2025-08-30 01:06:20,007 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2400).
+2025-08-30 01:06:25,340 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2450).
+2025-08-30 01:06:30,709 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2500).
+2025-08-30 01:06:35,396 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2550).
+2025-08-30 01:06:40,819 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2600).
+2025-08-30 01:06:46,421 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2650).
+2025-08-30 01:06:52,072 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2700).
+2025-08-30 01:06:57,205 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2750).
+2025-08-30 01:07:02,554 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2800).
+2025-08-30 01:07:08,173 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2850).
+2025-08-30 01:07:14,288 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2900).
+2025-08-30 01:07:19,613 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 2950).
+2025-08-30 01:07:24,867 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3000).
+2025-08-30 01:07:29,991 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3050).
+2025-08-30 01:07:36,231 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3100).
+2025-08-30 01:07:41,904 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3150).
+2025-08-30 01:07:47,273 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3200).
+2025-08-30 01:07:52,785 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3250).
+2025-08-30 01:07:58,675 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3300).
+2025-08-30 01:08:04,869 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3350).
+2025-08-30 01:08:10,134 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3400).
+2025-08-30 01:08:16,494 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3450).
+2025-08-30 01:08:22,222 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3500).
+2025-08-30 01:08:27,295 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3550).
+2025-08-30 01:08:32,467 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3600).
+2025-08-30 01:08:37,082 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3650).
+2025-08-30 01:08:42,399 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3700).
+2025-08-30 01:08:47,863 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3750).
+2025-08-30 01:08:53,266 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3800).
+2025-08-30 01:08:58,388 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3850).
+2025-08-30 01:09:04,257 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3900).
+2025-08-30 01:09:10,065 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 3950).
+2025-08-30 01:09:15,645 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4000).
+2025-08-30 01:09:21,490 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4050).
+2025-08-30 01:09:27,021 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4100).
+2025-08-30 01:09:32,955 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4150).
+2025-08-30 01:09:38,637 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4200).
+2025-08-30 01:09:44,700 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4250).
+2025-08-30 01:09:50,566 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4300).
+2025-08-30 01:09:55,899 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4350).
+2025-08-30 01:10:01,352 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4400).
+2025-08-30 01:10:07,043 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4450).
+2025-08-30 01:10:12,835 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4500).
+2025-08-30 01:10:18,284 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4550).
+2025-08-30 01:10:23,933 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4600).
+2025-08-30 01:10:29,681 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4650).
+2025-08-30 01:10:35,489 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4700).
+2025-08-30 01:10:40,693 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4750).
+2025-08-30 01:10:46,544 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4800).
+2025-08-30 01:10:51,396 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4850).
+2025-08-30 01:10:56,865 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4900).
+2025-08-30 01:11:02,042 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 4950).
+2025-08-30 01:11:07,511 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5000).
+2025-08-30 01:11:13,163 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5050).
+2025-08-30 01:11:18,558 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5100).
+2025-08-30 01:11:24,187 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5150).
+2025-08-30 01:11:29,387 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5200).
+2025-08-30 01:11:34,990 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5250).
+2025-08-30 01:11:40,700 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5300).
+2025-08-30 01:11:46,110 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5350).
+2025-08-30 01:11:51,550 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5400).
+2025-08-30 01:11:57,283 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5450).
+2025-08-30 01:12:02,954 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5500).
+2025-08-30 01:12:08,269 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5550).
+2025-08-30 01:12:13,993 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5600).
+2025-08-30 01:12:19,541 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5650).
+2025-08-30 01:12:25,310 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5700).
+2025-08-30 01:12:30,387 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5750).
+2025-08-30 01:12:35,860 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5800).
+2025-08-30 01:12:41,009 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5850).
+2025-08-30 01:12:46,535 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5900).
+2025-08-30 01:12:51,363 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 5950).
+2025-08-30 01:12:57,087 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6000).
+2025-08-30 01:13:02,722 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6050).
+2025-08-30 01:13:08,505 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6100).
+2025-08-30 01:13:14,037 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6150).
+2025-08-30 01:13:20,191 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6200).
+2025-08-30 01:13:25,925 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6250).
+2025-08-30 01:13:31,654 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6300).
+2025-08-30 01:13:37,010 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6350).
+2025-08-30 01:13:42,556 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6400).
+2025-08-30 01:13:47,943 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6450).
+2025-08-30 01:13:53,674 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6500).
+2025-08-30 01:13:58,974 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6550).
+2025-08-30 01:14:04,637 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6600).
+2025-08-30 01:14:10,371 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6650).
+2025-08-30 01:14:15,645 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6700).
+2025-08-30 01:14:21,384 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6750).
+2025-08-30 01:14:27,135 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6800).
+2025-08-30 01:14:32,803 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6850).
+2025-08-30 01:14:38,567 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6900).
+2025-08-30 01:14:44,194 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 6950).
+2025-08-30 01:14:49,825 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7000).
+2025-08-30 01:14:55,733 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7050).
+2025-08-30 01:15:01,499 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7100).
+2025-08-30 01:15:07,198 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7150).
+2025-08-30 01:15:12,885 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7200).
+2025-08-30 01:15:18,270 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7250).
+2025-08-30 01:15:23,487 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7300).
+2025-08-30 01:15:28,516 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7350).
+2025-08-30 01:15:34,067 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7400).
+2025-08-30 01:15:37,018 - INFO - Loaded 158 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\Openairag\supremecourttxt
+2025-08-30 01:15:37,020 - INFO - Filtered to 158 minimal documents.
+2025-08-30 01:15:39,656 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7450).
+2025-08-30 01:15:44,440 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:15:44,440 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:15:45,561 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7500).
+2025-08-30 01:15:47,832 - INFO - Successfully prepared 6869 text chunks with embeddings.
+2025-08-30 01:15:48,487 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:15:48,487 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:15:50,499 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7550).
+2025-08-30 01:15:51,357 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 01:15:53,781 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:15:55,765 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7600).
+2025-08-30 01:16:00,706 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7650).
+2025-08-30 01:16:05,602 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7700).
+2025-08-30 01:16:10,872 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7750).
+2025-08-30 01:16:16,656 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7800).
+2025-08-30 01:16:22,728 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7850).
+2025-08-30 01:16:28,356 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7900).
+2025-08-30 01:16:34,013 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 7950).
+2025-08-30 01:16:39,660 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8000).
+2025-08-30 01:16:45,242 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8050).
+2025-08-30 01:16:50,648 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8100).
+2025-08-30 01:16:56,637 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8150).
+2025-08-30 01:17:02,252 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8200).
+2025-08-30 01:17:08,136 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8250).
+2025-08-30 01:17:13,380 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8300).
+2025-08-30 01:17:18,825 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8350).
+2025-08-30 01:17:24,589 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8400).
+2025-08-30 01:17:30,284 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8450).
+2025-08-30 01:17:36,170 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8500).
+2025-08-30 01:17:42,082 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8550).
+2025-08-30 01:17:48,030 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8600).
+2025-08-30 01:17:53,688 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8650).
+2025-08-30 01:17:59,361 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8700).
+2025-08-30 01:18:05,364 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8750).
+2025-08-30 01:18:10,787 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8800).
+2025-08-30 01:18:16,427 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8850).
+2025-08-30 01:18:21,964 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8900).
+2025-08-30 01:18:27,883 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 8950).
+2025-08-30 01:18:31,380 - INFO - Loaded 158 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\Openairag\supremecourttxt
+2025-08-30 01:18:31,381 - INFO - Filtered to 158 minimal documents.
+2025-08-30 01:18:31,603 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:18:31,603 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:18:34,106 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9000).
+2025-08-30 01:18:34,510 - INFO - Successfully prepared 6869 text chunks with embeddings.
+2025-08-30 01:18:34,935 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:18:34,935 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:18:37,849 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 01:18:39,141 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9050).
+2025-08-30 01:18:39,253 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:18:44,145 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9100).
+2025-08-30 01:18:49,285 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9150).
+2025-08-30 01:18:54,325 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9200).
+2025-08-30 01:18:59,911 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9250).
+2025-08-30 01:19:05,607 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9300).
+2025-08-30 01:19:06,155 - INFO - \U0001f50d Query: Explain the structure of the Indian Parliament.
+2025-08-30 01:19:06,163 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:19:06,163 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:19:10,745 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9350).
+2025-08-30 01:19:10,911 - ERROR - \u274c Retrieval failed: "Input to ChatPromptTemplate is missing variables {'exam_target', 'max_words', 'audience', 'language'}.  Expected: ['audience', 'context', 'exam_target', 'input', 'language', 'max_words'] Received: ['input', 'context']\nNote: if you intended {exam_target} to be part of the string and not a variable, please escape it with double curly braces like: '{{exam_target}}'.\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT "
+2025-08-30 01:19:16,270 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9400).
+2025-08-30 01:19:21,900 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9450).
+2025-08-30 01:19:27,461 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9500).
+2025-08-30 01:19:32,840 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9550).
+2025-08-30 01:19:37,958 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9600).
+2025-08-30 01:19:43,441 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9650).
+2025-08-30 01:19:47,697 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9700).
+2025-08-30 01:19:52,692 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9750).
+2025-08-30 01:19:57,882 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9800).
+2025-08-30 01:20:03,286 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9850).
+2025-08-30 01:20:08,093 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9900).
+2025-08-30 01:20:13,266 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 9950).
+2025-08-30 01:20:18,877 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10000).
+2025-08-30 01:20:23,971 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10050).
+2025-08-30 01:20:29,589 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10100).
+2025-08-30 01:20:34,792 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10150).
+2025-08-30 01:20:40,772 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10200).
+2025-08-30 01:20:46,383 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10250).
+2025-08-30 01:20:52,121 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10300).
+2025-08-30 01:20:57,793 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10350).
+2025-08-30 01:21:03,920 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10400).
+2025-08-30 01:21:09,870 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10450).
+2025-08-30 01:21:15,529 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10500).
+2025-08-30 01:21:21,087 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10550).
+2025-08-30 01:21:27,376 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10600).
+2025-08-30 01:21:33,313 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10650).
+2025-08-30 01:21:38,857 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10700).
+2025-08-30 01:21:44,143 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10750).
+2025-08-30 01:21:49,661 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10800).
+2025-08-30 01:21:55,218 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10850).
+2025-08-30 01:22:01,062 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10900).
+2025-08-30 01:22:06,356 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 10950).
+2025-08-30 01:22:11,775 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11000).
+2025-08-30 01:22:17,942 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11050).
+2025-08-30 01:22:23,506 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11100).
+2025-08-30 01:22:28,962 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11150).
+2025-08-30 01:22:34,589 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11200).
+2025-08-30 01:22:40,755 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11250).
+2025-08-30 01:22:46,390 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11300).
+2025-08-30 01:22:52,419 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11350).
+2025-08-30 01:22:58,103 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11400).
+2025-08-30 01:23:03,536 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11450).
+2025-08-30 01:23:09,193 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11500).
+2025-08-30 01:23:15,646 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11550).
+2025-08-30 01:23:21,800 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11600).
+2025-08-30 01:23:27,429 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11650).
+2025-08-30 01:23:33,637 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11700).
+2025-08-30 01:23:39,750 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11750).
+2025-08-30 01:23:45,995 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11800).
+2025-08-30 01:23:51,629 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11850).
+2025-08-30 01:23:57,885 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11900).
+2025-08-30 01:24:04,054 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 11950).
+2025-08-30 01:24:10,264 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12000).
+2025-08-30 01:24:16,000 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12050).
+2025-08-30 01:24:21,715 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12100).
+2025-08-30 01:24:28,109 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12150).
+2025-08-30 01:24:34,083 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12200).
+2025-08-30 01:24:39,716 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12250).
+2025-08-30 01:24:45,101 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12300).
+2025-08-30 01:24:51,014 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12350).
+2025-08-30 01:24:57,187 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12400).
+2025-08-30 01:25:02,977 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12450).
+2025-08-30 01:25:08,658 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12500).
+2025-08-30 01:25:14,374 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12550).
+2025-08-30 01:25:19,653 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12600).
+2025-08-30 01:25:25,438 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12650).
+2025-08-30 01:25:30,888 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12700).
+2025-08-30 01:25:36,262 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12750).
+2025-08-30 01:25:42,242 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12800).
+2025-08-30 01:25:48,082 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12850).
+2025-08-30 01:25:53,944 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12900).
+2025-08-30 01:25:59,781 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 12950).
+2025-08-30 01:26:05,715 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13000).
+2025-08-30 01:26:11,200 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13050).
+2025-08-30 01:26:17,001 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13100).
+2025-08-30 01:26:22,886 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13150).
+2025-08-30 01:26:29,164 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13200).
+2025-08-30 01:26:35,104 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13250).
+2025-08-30 01:26:41,131 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13300).
+2025-08-30 01:26:47,396 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13350).
+2025-08-30 01:26:53,600 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13400).
+2025-08-30 01:27:00,583 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13450).
+2025-08-30 01:27:06,422 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13500).
+2025-08-30 01:27:11,994 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13550).
+2025-08-30 01:27:17,780 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13600).
+2025-08-30 01:27:19,231 - INFO - Loaded 158 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\Openairag\supremecourttxt
+2025-08-30 01:27:19,232 - INFO - Filtered to 158 minimal documents.
+2025-08-30 01:27:19,689 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:27:19,689 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:27:22,703 - INFO - Successfully prepared 6869 text chunks with embeddings.
+2025-08-30 01:27:23,153 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:27:23,153 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:27:23,652 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13650).
+2025-08-30 01:27:26,128 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 01:27:27,279 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:27:28,681 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13700).
+2025-08-30 01:27:33,530 - INFO - \U0001f50d Query: Explain the structure of the Indian Parliament.
+2025-08-30 01:27:33,536 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:27:33,536 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:27:34,465 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13750).
+2025-08-30 01:27:38,101 - ERROR - \u274c Retrieval failed: Document prompt requires documents to have metadata variables: ["metadata[chapter] if metadata and 'chapter' in metadata else '—'", "metadata[class] if metadata and 'class' in metadata else (metadata[level] if metadata and 'level' in metadata else '—')", "metadata[doc_id] if metadata and 'doc_id' in metadata else '?'", "metadata[edition] if metadata and 'edition' in metadata else (metadata[year] if metadata and 'year' in metadata else '—')", "metadata[isbn] if metadata and 'isbn' in metadata else (metadata[pdf_link] if metadata and 'pdf_link' in metadata else '—')", "metadata[pages] if metadata and 'pages' in metadata else '—'", "metadata[publisher] if metadata and 'publisher' in metadata else (metadata[series] if metadata and 'series' in metadata else '—')", "metadata[source] if metadata and 'source' in metadata else '—'", "metadata[subject] if metadata and 'subject' in metadata else '—'", "metadata[title] if metadata and 'title' in metadata else 'Untitled'"]. Received document with missing metadata: ["metadata[edition] if metadata and 'edition' in metadata else (metadata[year] if metadata and 'year' in metadata else '—')", "metadata[chapter] if metadata and 'chapter' in metadata else '—'", "metadata[isbn] if metadata and 'isbn' in metadata else (metadata[pdf_link] if metadata and 'pdf_link' in metadata else '—')", "metadata[pages] if metadata and 'pages' in metadata else '—'", "metadata[doc_id] if metadata and 'doc_id' in metadata else '?'", "metadata[title] if metadata and 'title' in metadata else 'Untitled'", "metadata[publisher] if metadata and 'publisher' in metadata else (metadata[series] if metadata and 'series' in metadata else '—')", "metadata[class] if metadata and 'class' in metadata else (metadata[level] if metadata and 'level' in metadata else '—')", "metadata[subject] if metadata and 'subject' in metadata else '—'", "metadata[source] if metadata and 'source' in metadata else '—'"].
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT 
+2025-08-30 01:27:40,205 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13800).
+2025-08-30 01:27:45,970 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13850).
+2025-08-30 01:27:52,590 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13900).
+2025-08-30 01:27:58,186 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 13950).
+2025-08-30 01:28:03,634 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14000).
+2025-08-30 01:28:09,374 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14050).
+2025-08-30 01:28:15,204 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14100).
+2025-08-30 01:28:20,765 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14150).
+2025-08-30 01:28:26,218 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14200).
+2025-08-30 01:28:32,238 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14250).
+2025-08-30 01:28:38,023 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14300).
+2025-08-30 01:28:45,025 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14350).
+2025-08-30 01:28:50,750 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14400).
+2025-08-30 01:28:56,594 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14450).
+2025-08-30 01:29:02,231 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14500).
+2025-08-30 01:29:08,219 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14550).
+2025-08-30 01:29:13,533 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14600).
+2025-08-30 01:29:19,113 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14650).
+2025-08-30 01:29:24,903 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14700).
+2025-08-30 01:29:30,628 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14750).
+2025-08-30 01:29:36,664 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14800).
+2025-08-30 01:29:42,499 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14850).
+2025-08-30 01:29:48,639 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14900).
+2025-08-30 01:29:54,114 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 14950).
+2025-08-30 01:29:59,650 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15000).
+2025-08-30 01:30:05,144 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15050).
+2025-08-30 01:30:10,066 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15100).
+2025-08-30 01:30:15,793 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15150).
+2025-08-30 01:30:21,235 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15200).
+2025-08-30 01:30:27,529 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15250).
+2025-08-30 01:30:32,981 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15300).
+2025-08-30 01:30:38,642 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15350).
+2025-08-30 01:30:44,336 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15400).
+2025-08-30 01:30:49,695 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15450).
+2025-08-30 01:30:55,569 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15500).
+2025-08-30 01:31:01,145 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15550).
+2025-08-30 01:31:05,016 - INFO - Loaded 158 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\Openairag\supremecourttxt
+2025-08-30 01:31:05,016 - INFO - Filtered to 158 minimal documents.
+2025-08-30 01:31:05,206 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:31:05,206 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:31:07,030 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15600).
+2025-08-30 01:31:08,426 - INFO - Successfully prepared 6869 text chunks with embeddings.
+2025-08-30 01:31:09,881 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:31:09,881 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:31:12,928 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15650).
+2025-08-30 01:31:13,135 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 01:31:14,475 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:31:18,861 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15700).
+2025-08-30 01:31:22,465 - INFO - \U0001f50d Query: Explain the structure of the Indian Parliament.
+2025-08-30 01:31:22,475 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:31:22,475 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:31:24,902 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15750).
+2025-08-30 01:31:27,661 - ERROR - \u274c Retrieval failed: Document prompt requires documents to have metadata variables: ['chapter', 'class', 'doc_id', 'edition', 'isbn', 'level', 'pages', 'pdf_link', 'publisher', 'series', 'source', 'subject', 'title', 'year']. Received document with missing metadata: ['pages', 'publisher', 'edition', 'title', 'chapter', 'isbn', 'pdf_link', 'level', 'class', 'year', 'doc_id', 'series', 'subject'].
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT 
+2025-08-30 01:31:30,224 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15800).
+2025-08-30 01:31:35,712 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15850).
+2025-08-30 01:31:41,081 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15900).
+2025-08-30 01:31:46,532 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 15950).
+2025-08-30 01:31:52,404 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16000).
+2025-08-30 01:31:58,115 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16050).
+2025-08-30 01:32:03,458 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16100).
+2025-08-30 01:32:09,329 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16150).
+2025-08-30 01:32:15,528 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16200).
+2025-08-30 01:32:21,276 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16250).
+2025-08-30 01:32:26,789 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16300).
+2025-08-30 01:32:32,366 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16350).
+2025-08-30 01:32:38,257 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16400).
+2025-08-30 01:32:41,802 - INFO - Loaded 158 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\Openairag\supremecourttxt
+2025-08-30 01:32:41,803 - INFO - Filtered to 158 minimal documents.
+2025-08-30 01:32:41,987 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:32:41,987 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:32:44,028 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16450).
+2025-08-30 01:32:44,927 - INFO - Successfully prepared 6869 text chunks with embeddings.
+2025-08-30 01:32:45,506 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:32:45,506 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:32:48,819 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 01:32:49,722 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:32:49,925 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16500).
+2025-08-30 01:32:55,821 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16550).
+2025-08-30 01:33:01,549 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16600).
+2025-08-30 01:33:06,981 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16650).
+2025-08-30 01:33:12,894 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16700).
+2025-08-30 01:33:18,554 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16750).
+2025-08-30 01:33:24,243 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16800).
+2025-08-30 01:33:29,868 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16850).
+2025-08-30 01:33:35,746 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16900).
+2025-08-30 01:33:41,548 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 16950).
+2025-08-30 01:33:47,821 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17000).
+2025-08-30 01:33:54,178 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17050).
+2025-08-30 01:34:00,138 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17100).
+2025-08-30 01:34:05,927 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17150).
+2025-08-30 01:34:11,156 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17200).
+2025-08-30 01:34:16,173 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17250).
+2025-08-30 01:34:21,854 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17300).
+2025-08-30 01:34:27,486 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17350).
+2025-08-30 01:34:32,997 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17400).
+2025-08-30 01:34:39,465 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17450).
+2025-08-30 01:34:45,052 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17500).
+2025-08-30 01:34:51,175 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17550).
+2025-08-30 01:34:56,579 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17600).
+2025-08-30 01:35:02,242 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17650).
+2025-08-30 01:35:07,471 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17700).
+2025-08-30 01:35:12,991 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17750).
+2025-08-30 01:35:18,688 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17800).
+2025-08-30 01:35:24,664 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17850).
+2025-08-30 01:35:30,268 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17900).
+2025-08-30 01:35:35,651 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 17950).
+2025-08-30 01:35:41,448 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18000).
+2025-08-30 01:35:47,103 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18050).
+2025-08-30 01:35:53,334 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18100).
+2025-08-30 01:35:58,953 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18150).
+2025-08-30 01:36:04,784 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18200).
+2025-08-30 01:36:10,768 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18250).
+2025-08-30 01:36:16,105 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18300).
+2025-08-30 01:36:20,090 - INFO - Loaded 158 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\Openairag\supremecourttxt
+2025-08-30 01:36:20,091 - INFO - Filtered to 158 minimal documents.
+2025-08-30 01:36:20,266 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:36:20,267 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:36:22,392 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18350).
+2025-08-30 01:36:23,331 - INFO - Successfully prepared 6869 text chunks with embeddings.
+2025-08-30 01:36:24,042 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:36:24,042 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:36:27,455 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 01:36:27,840 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18400).
+2025-08-30 01:36:28,856 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:36:33,387 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18450).
+2025-08-30 01:36:38,454 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18500).
+2025-08-30 01:36:43,984 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18550).
+2025-08-30 01:36:49,971 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18600).
+2025-08-30 01:36:55,253 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18650).
+2025-08-30 01:37:00,840 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18700).
+2025-08-30 01:37:06,474 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18750).
+2025-08-30 01:37:11,603 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18800).
+2025-08-30 01:37:16,543 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18850).
+2025-08-30 01:37:21,835 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18900).
+2025-08-30 01:37:26,028 - INFO - Loaded 101 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output
+2025-08-30 01:37:26,029 - INFO - Filtered to 101 minimal documents.
+2025-08-30 01:37:26,898 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 18950).
+2025-08-30 01:37:27,123 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:37:27,123 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:37:30,499 - INFO - Successfully prepared 24416 text chunks with embeddings.
+2025-08-30 01:37:32,317 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19000).
+2025-08-30 01:37:33,026 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:37:33,026 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:37:36,362 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 01:37:37,129 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:37:37,886 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19050).
+2025-08-30 01:37:43,543 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19100).
+2025-08-30 01:37:49,021 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19150).
+2025-08-30 01:37:54,676 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19200).
+2025-08-30 01:38:00,026 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19250).
+2025-08-30 01:38:06,182 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19300).
+2025-08-30 01:38:11,407 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19350).
+2025-08-30 01:38:17,591 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19400).
+2025-08-30 01:38:23,092 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19450).
+2025-08-30 01:38:28,220 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19500).
+2025-08-30 01:38:33,246 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19550).
+2025-08-30 01:38:38,943 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19600).
+2025-08-30 01:38:44,391 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19650).
+2025-08-30 01:38:49,573 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19700).
+2025-08-30 01:38:55,123 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19750).
+2025-08-30 01:38:58,540 - INFO - \U0001f50d Query: Explain the structure of the Indian Parliament.
+2025-08-30 01:38:58,549 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:38:58,549 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:39:01,082 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19800).
+2025-08-30 01:39:03,009 - ERROR - \u274c Retrieval failed: "Input to ChatPromptTemplate is missing variables {'exam_target', 'max_words', 'audience', 'language'}.  Expected: ['audience', 'context', 'exam_target', 'input', 'language', 'max_words'] Received: ['input', 'context']\nNote: if you intended {exam_target} to be part of the string and not a variable, please escape it with double curly braces like: '{{exam_target}}'.\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT "
+2025-08-30 01:39:06,770 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19850).
+2025-08-30 01:39:13,334 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19900).
+2025-08-30 01:39:19,173 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 19950).
+2025-08-30 01:39:25,285 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20000).
+2025-08-30 01:39:30,835 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20050).
+2025-08-30 01:39:36,725 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20100).
+2025-08-30 01:39:42,742 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20150).
+2025-08-30 01:39:48,783 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20200).
+2025-08-30 01:39:54,267 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20250).
+2025-08-30 01:39:59,816 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20300).
+2025-08-30 01:40:05,159 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20350).
+2025-08-30 01:40:10,838 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20400).
+2025-08-30 01:40:16,490 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20450).
+2025-08-30 01:40:22,332 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20500).
+2025-08-30 01:40:28,970 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20550).
+2025-08-30 01:40:34,393 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20600).
+2025-08-30 01:40:39,934 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20650).
+2025-08-30 01:40:44,707 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20700).
+2025-08-30 01:40:50,005 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20750).
+2025-08-30 01:40:54,654 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20800).
+2025-08-30 01:40:59,844 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20850).
+2025-08-30 01:41:05,123 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20900).
+2025-08-30 01:41:09,954 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 20950).
+2025-08-30 01:41:15,766 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21000).
+2025-08-30 01:41:21,695 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21050).
+2025-08-30 01:41:27,491 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21100).
+2025-08-30 01:41:33,303 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21150).
+2025-08-30 01:41:39,270 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21200).
+2025-08-30 01:41:45,130 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21250).
+2025-08-30 01:41:50,472 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21300).
+2025-08-30 01:41:56,503 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21350).
+2025-08-30 01:42:01,975 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21400).
+2025-08-30 01:42:07,659 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21450).
+2025-08-30 01:42:13,050 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21500).
+2025-08-30 01:42:18,979 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21550).
+2025-08-30 01:42:24,360 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21600).
+2025-08-30 01:42:29,844 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21650).
+2025-08-30 01:42:35,129 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21700).
+2025-08-30 01:42:40,788 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21750).
+2025-08-30 01:42:46,082 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21800).
+2025-08-30 01:42:49,388 - INFO - Loaded 101 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output
+2025-08-30 01:42:49,389 - INFO - Filtered to 101 minimal documents.
+2025-08-30 01:42:50,461 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:42:50,461 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:42:51,598 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21850).
+2025-08-30 01:42:53,515 - INFO - Successfully prepared 24416 text chunks with embeddings.
+2025-08-30 01:42:56,357 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:42:56,357 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:42:56,774 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21900).
+2025-08-30 01:42:59,293 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 01:43:00,328 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:43:02,213 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 21950).
+2025-08-30 01:43:05,580 - INFO - \U0001f50d Query: Explain the structure of the Indian Parliament.
+2025-08-30 01:43:05,592 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:43:05,592 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:43:07,872 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22000).
+2025-08-30 01:43:10,514 - ERROR - \u274c Retrieval failed: "Input to ChatPromptTemplate is missing variables {'max_words', 'audience', 'language'}.  Expected: ['audience', 'context', 'input', 'language', 'max_words'] Received: ['input', 'context']\nNote: if you intended {max_words} to be part of the string and not a variable, please escape it with double curly braces like: '{{max_words}}'.\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT "
+2025-08-30 01:43:13,062 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22050).
+2025-08-30 01:43:19,169 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22100).
+2025-08-30 01:43:27,055 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22150).
+2025-08-30 01:43:32,579 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22200).
+2025-08-30 01:43:38,072 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22250).
+2025-08-30 01:43:43,953 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22300).
+2025-08-30 01:43:49,465 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22350).
+2025-08-30 01:43:55,510 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22400).
+2025-08-30 01:44:00,819 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22450).
+2025-08-30 01:44:05,557 - INFO - Loaded 101 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output
+2025-08-30 01:44:05,557 - INFO - Filtered to 101 minimal documents.
+2025-08-30 01:44:06,287 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22500).
+2025-08-30 01:44:06,647 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:44:06,647 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:44:09,832 - INFO - Successfully prepared 24416 text chunks with embeddings.
+2025-08-30 01:44:12,042 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22550).
+2025-08-30 01:44:12,574 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:44:12,575 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:44:16,055 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 01:44:17,212 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:44:21,535 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22600).
+2025-08-30 01:44:24,523 - INFO - \U0001f50d Query: Explain the structure of the Indian Parliament.
+2025-08-30 01:44:24,538 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:44:24,539 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:44:27,102 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22650).
+2025-08-30 01:44:29,178 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2025-08-30 01:44:29,180 - ERROR - \u274c Retrieval failed: Error code: 413 - {'error': {'message': 'Request too large for model `llama3-8b-8192` in organization `org_01jktj6gf0fvb92ydg2hyfxkpj` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 12162, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2025-08-30 01:44:32,670 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22700).
+2025-08-30 01:44:38,287 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22750).
+2025-08-30 01:44:44,310 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22800).
+2025-08-30 01:44:49,619 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22850).
+2025-08-30 01:44:55,203 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22900).
+2025-08-30 01:45:00,608 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 22950).
+2025-08-30 01:45:06,724 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23000).
+2025-08-30 01:45:12,709 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23050).
+2025-08-30 01:45:18,555 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23100).
+2025-08-30 01:45:24,062 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23150).
+2025-08-30 01:45:29,598 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23200).
+2025-08-30 01:45:36,688 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23250).
+2025-08-30 01:45:42,217 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23300).
+2025-08-30 01:45:47,578 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23350).
+2025-08-30 01:45:53,352 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23400).
+2025-08-30 01:45:58,645 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23450).
+2025-08-30 01:46:03,799 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23500).
+2025-08-30 01:46:09,313 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23550).
+2025-08-30 01:46:14,585 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23600).
+2025-08-30 01:46:17,713 - INFO - Loaded 101 documents from C:\Users\aswin\OneDrive\Documents\Data Science\Gen AI\GOV_Study_Buddy\txt_output
+2025-08-30 01:46:17,714 - INFO - Filtered to 101 minimal documents.
+2025-08-30 01:46:19,002 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:46:19,003 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:46:20,277 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23650).
+2025-08-30 01:46:22,359 - INFO - Successfully prepared 24416 text chunks with embeddings.
+2025-08-30 01:46:25,693 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23700).
+2025-08-30 01:46:25,912 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:46:25,912 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:46:28,822 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 01:46:30,037 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:46:31,144 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23750).
+2025-08-30 01:46:34,376 - INFO - \U0001f50d Query: Explain the structure of the Indian Parliament.
+2025-08-30 01:46:34,388 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:46:34,389 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:46:36,775 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23800).
+2025-08-30 01:46:39,918 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2025-08-30 01:46:39,920 - ERROR - \u274c Retrieval failed: Error code: 413 - {'error': {'message': 'Request too large for model `llama3-8b-8192` in organization `org_01jktj6gf0fvb92ydg2hyfxkpj` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 12150, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2025-08-30 01:46:42,644 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23850).
+2025-08-30 01:46:48,244 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23900).
+2025-08-30 01:46:53,158 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 23950).
+2025-08-30 01:46:58,669 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 24000).
+2025-08-30 01:47:04,029 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 24050).
+2025-08-30 01:47:09,609 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 24100).
+2025-08-30 01:47:15,026 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 24150).
+2025-08-30 01:47:20,424 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 24200).
+2025-08-30 01:47:26,218 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 24250).
+2025-08-30 01:47:31,632 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 24300).
+2025-08-30 01:47:36,740 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 24350).
+2025-08-30 01:47:42,358 - INFO - \u2705 Uploaded batch of 50 documents (Total uploaded: 24400).
+2025-08-30 01:47:46,151 - INFO - \u2705 Uploaded batch of 16 documents (Total uploaded: 24416).
+2025-08-30 01:47:46,152 - INFO - \U0001f389 Successfully stored 24416 documents in Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:47:46,182 - INFO - \u2705 Pipeline completed and documents stored in Pinecone.
+2025-08-30 01:50:12,378 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:50:12,378 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:50:15,423 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 01:50:16,790 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:50:21,163 - INFO - \U0001f50d Query: Explain the structure of the Indian Parliament.
+2025-08-30 01:50:21,175 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:50:21,175 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:50:25,625 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2025-08-30 01:50:25,625 - ERROR - \u274c Retrieval failed: Error code: 413 - {'error': {'message': 'Request too large for model `llama3-8b-8192` in organization `org_01jktj6gf0fvb92ydg2hyfxkpj` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 7482, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2025-08-30 01:52:08,754 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:52:08,754 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:52:11,629 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 01:52:12,952 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:52:17,849 - INFO - \U0001f50d Query: Explain the structure of the Indian Parliament.
+2025-08-30 01:52:17,860 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:52:17,860 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:52:22,271 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2025-08-30 01:52:22,272 - ERROR - \u274c Retrieval failed: Error code: 413 - {'error': {'message': 'Request too large for model `llama3-8b-8192` in organization `org_01jktj6gf0fvb92ydg2hyfxkpj` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 7482, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2025-08-30 01:54:50,344 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:54:50,344 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:54:53,528 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 01:54:55,121 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:54:55,128 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:54:55,128 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:56:16,493 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:56:16,493 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:56:19,348 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 01:56:20,898 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:56:20,906 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:56:20,906 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:56:33,606 - INFO - \U0001f50d Query: what 1917 act
+2025-08-30 01:56:33,624 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:56:33,624 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:56:39,232 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 01:56:39,371 - INFO - \u2705 Similarity (query \u2194 answer): 0.5109
+2025-08-30 01:56:39,371 - INFO - \u2705 Faithfulness (context \u2194 answer): 0.7223
+2025-08-30 01:58:27,584 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:58:27,584 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:58:30,480 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 01:58:32,243 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 01:58:32,251 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:58:32,251 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:58:35,067 - INFO - \U0001f50d Query: what 1917 act
+2025-08-30 01:58:35,076 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:58:35,076 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:58:40,553 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 01:58:40,672 - INFO - \u2705 Similarity (query \u2194 answer): 0.5304
+2025-08-30 01:58:40,673 - INFO - \u2705 Faithfulness (context \u2194 answer): 0.5703
+2025-08-30 01:59:27,255 - INFO - \U0001f50d Query: Explain the structure of the Indian Parliament.
+2025-08-30 01:59:27,267 - INFO - Use pytorch device_name: cpu
+2025-08-30 01:59:27,268 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 01:59:31,374 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 01:59:31,540 - INFO - \u2705 Similarity (query \u2194 answer): 0.6855
+2025-08-30 01:59:31,540 - INFO - \u2705 Faithfulness (context \u2194 answer): 0.7173
+2025-08-30 02:02:46,914 - INFO - \U0001f50d Query: Who was Ashoka and why is he remembered as one of the greatest Mauryan rulers?
+2025-08-30 02:02:46,930 - INFO - Use pytorch device_name: cpu
+2025-08-30 02:02:46,930 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 02:02:52,467 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 02:02:52,676 - INFO - \u2705 Similarity (query \u2194 answer): 0.7318
+2025-08-30 02:02:52,676 - INFO - \u2705 Faithfulness (context \u2194 answer): 0.7564
+2025-08-30 02:03:45,178 - INFO - \U0001f50d Query: Discuss the economic impact of the Permanent Settlement of 1793 on Indian agrarian society
+2025-08-30 02:03:45,190 - INFO - Use pytorch device_name: cpu
+2025-08-30 02:03:45,190 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 02:03:49,692 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 02:03:49,889 - INFO - \u2705 Similarity (query \u2194 answer): 0.7757
+2025-08-30 02:03:49,889 - INFO - \u2705 Faithfulness (context \u2194 answer): 0.7269
+2025-08-30 02:04:55,888 - INFO - \U0001f50d Query: The Revolt of 1857 was more than a mere mutiny.” Discuss with reference to its causes, spread, and consequences
+2025-08-30 02:04:55,901 - INFO - Use pytorch device_name: cpu
+2025-08-30 02:04:55,901 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 02:05:01,191 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 02:05:01,286 - INFO - \u2705 Similarity (query \u2194 answer): 0.7843
+2025-08-30 02:05:01,286 - INFO - \u2705 Faithfulness (context \u2194 answer): 0.5780
+2025-08-30 02:05:23,373 - INFO - \U0001f50d Query: How did the Non-Cooperation Movement (1920–22) differ in character and participation from the Civil Disobedience Movement (1930–34)?
+2025-08-30 02:05:23,390 - INFO - Use pytorch device_name: cpu
+2025-08-30 02:05:23,390 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 02:05:27,440 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 02:05:27,621 - INFO - \u2705 Similarity (query \u2194 answer): 0.8098
+2025-08-30 02:05:27,622 - INFO - \u2705 Faithfulness (context \u2194 answer): 0.6624
+2025-08-30 02:05:57,206 - INFO - \U0001f50d Query: Explain the role of the Inter-Tropical Convergence Zone (ITCZ) in the Indian monsoon system.
+2025-08-30 02:05:57,220 - INFO - Use pytorch device_name: cpu
+2025-08-30 02:05:57,221 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 02:06:01,123 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 02:06:01,313 - INFO - \u2705 Similarity (query \u2194 answer): 0.8615
+2025-08-30 02:06:01,313 - INFO - \u2705 Faithfulness (context \u2194 answer): 0.7739
+2025-08-30 02:06:45,631 - INFO - \U0001f50d Query: The Indian Parliament is supreme in law-making but not sovereign.” Discuss
+2025-08-30 02:06:45,645 - INFO - Use pytorch device_name: cpu
+2025-08-30 02:06:45,645 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 02:06:49,953 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 02:06:50,114 - INFO - \u2705 Similarity (query \u2194 answer): 0.8128
+2025-08-30 02:06:50,115 - INFO - \u2705 Faithfulness (context \u2194 answer): 0.7802
+2025-08-30 02:07:39,364 - INFO - \U0001f50d Query: State Newton’s three laws of motion with one example each.
+2025-08-30 02:07:39,377 - INFO - Use pytorch device_name: cpu
+2025-08-30 02:07:39,377 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 02:07:43,373 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 02:07:43,574 - INFO - \u2705 Similarity (query \u2194 answer): 0.7200
+2025-08-30 02:07:43,574 - INFO - \u2705 Faithfulness (context \u2194 answer): 0.7318
+2025-08-30 02:08:22,237 - INFO - \U0001f50d Query: Nuclear fusion is considered the ultimate source of energy.” Discuss with principles and challenges of harnessing it
+2025-08-30 02:08:22,249 - INFO - Use pytorch device_name: cpu
+2025-08-30 02:08:22,249 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 02:08:26,597 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 02:08:26,787 - INFO - \u2705 Similarity (query \u2194 answer): 0.7692
+2025-08-30 02:08:26,787 - INFO - \u2705 Faithfulness (context \u2194 answer): 0.8514
+2025-08-30 02:09:33,957 - INFO - \U0001f50d Query: Evaluate the integral:
+
+\u222b
+0
+\U0001d70b
+/
+2
+sin
+\u2061
+2
+\U0001d465
+\u2009
+\U0001d451
+\U0001d465
+\u222b
+0
+\u03c0/2
+	\u200b
+
+sin
+2
+xdx
+2025-08-30 02:09:33,968 - INFO - Use pytorch device_name: cpu
+2025-08-30 02:09:33,968 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 02:09:39,859 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 02:11:05,763 - INFO - \U0001f50d Query: If the sum of n terms of an arithmetic progression is \U0001d446\U0001d45b=3\U0001d45b2+2\U0001d45bSn=3n2+2n, find its 5th term
+2025-08-30 02:11:05,775 - INFO - Use pytorch device_name: cpu
+2025-08-30 02:11:05,776 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 02:11:11,575 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 02:11:38,727 - INFO - \U0001f50d Query: Show that the eigenvalues of a real symmetric matrix are always rea
+2025-08-30 02:11:38,740 - INFO - Use pytorch device_name: cpu
+2025-08-30 02:11:38,741 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 02:11:42,977 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 02:12:06,808 - INFO - \U0001f50d Query: How does Green Chemistry provide solutions for sustainable development? Give examples
+2025-08-30 02:12:06,820 - INFO - Use pytorch device_name: cpu
+2025-08-30 02:12:06,820 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 02:12:11,195 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 02:12:11,393 - INFO - \u2705 Similarity (query \u2194 answer): 0.7923
+2025-08-30 02:12:11,393 - INFO - \u2705 Faithfulness (context \u2194 answer): 0.6851
+2025-08-30 02:25:14,964 - INFO - Use pytorch device_name: cpu
+2025-08-30 02:25:14,964 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 02:25:18,451 - INFO - Loading Pinecone index 'test-txt-chatbot1'...
+2025-08-30 02:25:19,811 - INFO - \u2705 Successfully loaded Pinecone index 'test-txt-chatbot1'.
+2025-08-30 02:25:19,822 - INFO - Use pytorch device_name: cpu
+2025-08-30 02:25:19,822 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 02:25:27,825 - INFO - \U0001f50d Query: How does Green Chemistry provide solutions for sustainable development? Give examples
+2025-08-30 02:25:27,840 - INFO - Use pytorch device_name: cpu
+2025-08-30 02:25:27,840 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-30 02:25:33,598 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-30 02:25:33,798 - INFO - \u2705 Similarity (query \u2194 answer): 0.7563
+2025-08-30 02:25:33,798 - INFO - \u2705 Faithfulness (context \u2194 answer): 0.5113
